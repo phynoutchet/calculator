@@ -1,0 +1,61 @@
+body {
+    background-color: bisque;
+}
+
+.h1 {
+    display: flex;
+    justify-content: center;
+    font-style: italic;
+    font-weight: 800;
+}
+
+.container-main {
+    
+    margin: 60px auto;
+    height: 500px;
+    width: 345px;
+    border: 3px solid;
+    border-color: black;
+    border-radius: 15px;
+    background-color: black;
+}
+
+.container1 {
+    border-radius: 10px;
+    background-color: white;
+    height: 90px;
+    width: 300px;
+    border: solid;
+    margin: 20px;
+   font-size: xx-large;
+   text-align: right;
+    
+}
+
+.container2 {
+
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    
+}
+
+.btn, .btn1 {
+    background-color: gold;
+    color: black;
+    border-radius: 10px;
+    border: solid;
+    border-color: black;
+    margin: 3px;
+    width: 70px;
+    height: 70px;
+    font-size: xx-large;
+}
+
+.btn:hover {
+    background-color: rgb(124, 119, 88);
+}
+
+.btn1:hover {
+    background-color: rgb(124, 119, 88);
+}
